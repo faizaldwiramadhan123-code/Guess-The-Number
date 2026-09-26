@@ -38,7 +38,6 @@ def main():
             print("-" * 94)
             print(f"Kesempatan anda habis! Angka rahasianya adalah {angka_rahasia}")
 
-        # --- Bagian Loop Pilihan Lanjut atau Selesai ---
         print("-" * 94)
         print("1. Mau lanjut")
         print("2. Selesai")
